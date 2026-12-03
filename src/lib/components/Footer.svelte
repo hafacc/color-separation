@@ -2,6 +2,7 @@
 import { Tooltip } from "@ark-ui/svelte/tooltip";
 import GithubIcon from "~icons/fa6-brands/github";
 import InfoIcon from "~icons/fa6-solid/circle-info";
+import CommentIcon from "~icons/fa6-solid/comment";
 
 const {
   helpDisabled,
@@ -36,5 +37,14 @@ const {
     rel="noreferrer"
   >
     <GithubIcon />
+  </a>
+  <a
+    class="block p-2 rounded text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-700"
+    aria-label="give feedback"
+    href="https://github.com/hafacc/color-separation/issues"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <CommentIcon />
   </a>
 </div>
